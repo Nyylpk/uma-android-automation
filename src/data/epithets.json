@@ -1,4 +1,71 @@
 {
+    "A Grand Scion": {
+        "name": "A Grand Scion",
+        "bullet_points": [
+            "Daiichi Ruby only",
+            "Inherit memories from parents that won the Oka Sho and Queen Elizabeth II Cup",
+            "Win the Yasuda Kinen (Senior)",
+            "Win the Sprinters Stakes (Senior)"
+        ],
+        "scenarios": [],
+        "characters": [
+            "Daiichi Ruby"
+        ],
+        "matchers": [
+            {
+                "type": "winRace",
+                "name": "Yasuda Kinen",
+                "atClass": "Senior",
+                "displayLabel": "Win the Yasuda Kinen"
+            },
+            {
+                "type": "winRace",
+                "name": "Sprinters Stakes",
+                "atClass": "Senior",
+                "displayLabel": "Win the Sprinters Stakes"
+            }
+        ]
+    },
+    "A Polished Talent": {
+        "name": "A Polished Talent",
+        "bullet_points": [
+            "Grandmasters scenario only",
+            "Win the GUR, WBC and SWBC race"
+        ],
+        "scenarios": [
+            "Grandmasters"
+        ],
+        "characters": [],
+        "matchers": [
+            {
+                "type": "winRace",
+                "name": "GUR",
+                "displayLabel": "Win the GUR"
+            },
+            {
+                "type": "winRace",
+                "name": "WBC",
+                "displayLabel": "Win the WBC"
+            },
+            {
+                "type": "winRace",
+                "name": "SWBC race",
+                "displayLabel": "Win the SWBC race"
+            }
+        ]
+    },
+    "Advocate of Strength": {
+        "name": "Advocate of Strength",
+        "bullet_points": [
+            "Grandmasters scenario only",
+            "Increase Byerley Turk's Wisdom level to its maximum (5)"
+        ],
+        "scenarios": [
+            "Grandmasters"
+        ],
+        "characters": [],
+        "matchers": []
+    },
     "All-Around Otaku": {
         "name": "All-Around Otaku",
         "bullet_points": [
@@ -47,6 +114,19 @@
                 "displayLabel": "Win the Arima Kinen"
             }
         ]
+    },
+    "All-Out Front Runner": {
+        "name": "All-Out Front Runner",
+        "bullet_points": [
+            "Twin Turbo only",
+            "Use the \"Great Escape\" strategy in the Arima Kinen (Senior) and stay in first place from 200m since the start until the end and win the race",
+            "Reach 1200 or more Speed"
+        ],
+        "scenarios": [],
+        "characters": [
+            "Twin Turbo"
+        ],
+        "matchers": []
     },
     "All-Rounder": {
         "name": "All-Rounder",
@@ -209,6 +289,26 @@
             }
         ]
     },
+    "Bitey Menace": {
+        "name": "Bitey Menace",
+        "bullet_points": [
+            "Shinko Windy only",
+            "Win the February Stakes",
+            "Win two or more races in which you were rushing",
+            "Reach 1200 or more Power"
+        ],
+        "scenarios": [],
+        "characters": [
+            "Shinko Windy"
+        ],
+        "matchers": [
+            {
+                "type": "winRace",
+                "name": "February Stakes",
+                "displayLabel": "Win the February Stakes"
+            }
+        ]
+    },
     "Blinding Flash": {
         "name": "Blinding Flash",
         "bullet_points": [
@@ -260,12 +360,12 @@
     "Born to Perform": {
         "name": "Born to Perform",
         "bullet_points": [
-            "Brighter Together Our Grand Concert scenario only",
+            "Grand Concert scenario only",
             "Gather a total of 1500 or more Performance tokens",
             "Complete the Career"
         ],
         "scenarios": [
-            "Brighter Together Our Grand Concert"
+            "Grand Concert"
         ],
         "characters": [],
         "matchers": []
@@ -376,6 +476,18 @@
         "characters": [],
         "matchers": []
     },
+    "Collector of Knowledge": {
+        "name": "Collector of Knowledge",
+        "bullet_points": [
+            "Grandmasters scenario only",
+            "Obtain 60 Knowledge Fragments"
+        ],
+        "scenarios": [
+            "Grandmasters"
+        ],
+        "characters": [],
+        "matchers": []
+    },
     "Colossus": {
         "name": "Colossus",
         "bullet_points": [
@@ -432,15 +544,27 @@
         "characters": [],
         "matchers": []
     },
+    "Conveyor of Heart": {
+        "name": "Conveyor of Heart",
+        "bullet_points": [
+            "Grandmasters scenario only",
+            "Increase Godolphin Barb's Wisdom level to its maximum (5)"
+        ],
+        "scenarios": [
+            "Grandmasters"
+        ],
+        "characters": [],
+        "matchers": []
+    },
     "Cool and Composed": {
         "name": "Cool and Composed",
         "bullet_points": [
-            "Brighter Together Our Grand Concert scenario only",
+            "Grand Concert scenario only",
             "Gather a total of 300 or more Mental tokens",
             "Complete the Career"
         ],
         "scenarios": [
-            "Brighter Together Our Grand Concert"
+            "Grand Concert"
         ],
         "characters": [],
         "matchers": []
@@ -818,12 +942,12 @@
     "Divine Songster": {
         "name": "Divine Songster",
         "bullet_points": [
-            "Brighter Together Our Grand Concert scenario only",
+            "Grand Concert scenario only",
             "Gather a total of 300 or more Vocal tokens",
             "Complete the Career"
         ],
         "scenarios": [
-            "Brighter Together Our Grand Concert"
+            "Grand Concert"
         ],
         "characters": [],
         "matchers": []
@@ -1264,6 +1388,18 @@
             "Win a G2 race"
         ],
         "scenarios": [],
+        "characters": [],
+        "matchers": []
+    },
+    "GM Champion": {
+        "name": "GM Champion",
+        "bullet_points": [
+            "Grandmasters scenario only",
+            "Face the three Goddesses in the Grand Masters race and win"
+        ],
+        "scenarios": [
+            "Grandmasters"
+        ],
         "characters": [],
         "matchers": []
     },
@@ -1714,6 +1850,30 @@
         "characters": [],
         "matchers": []
     },
+    "Individuality Inheritor": {
+        "name": "Individuality Inheritor",
+        "bullet_points": [
+            "Grandmasters scenario only",
+            "Increase Darley Arabian's Wisdom level to its maximum (5)"
+        ],
+        "scenarios": [
+            "Grandmasters"
+        ],
+        "characters": [],
+        "matchers": []
+    },
+    "Inheritor of Wisdom": {
+        "name": "Inheritor of Wisdom",
+        "bullet_points": [
+            "Grandmasters scenario only",
+            "Exceed a total Goddess' Wisdom level of 9 spread across all goddesses"
+        ],
+        "scenarios": [
+            "Grandmasters"
+        ],
+        "characters": [],
+        "matchers": []
+    },
     "Inspired Intellect": {
         "name": "Inspired Intellect",
         "bullet_points": [
@@ -2059,11 +2219,11 @@
     "Legendary Reprise": {
         "name": "Legendary Reprise",
         "bullet_points": [
-            "Brighter Together Our Grand Concert scenario only",
+            "Grand Concert scenario only",
             "Hold a special Grand Live"
         ],
         "scenarios": [
-            "Brighter Together Our Grand Concert"
+            "Grand Concert"
         ],
         "characters": [],
         "matchers": []
@@ -2748,12 +2908,12 @@
     "Popping with Passion": {
         "name": "Popping with Passion",
         "bullet_points": [
-            "Brighter Together Our Grand Concert scenario only",
+            "Grand Concert scenario only",
             "Gather a total of 300 or more Passion tokens",
             "Complete the Career"
         ],
         "scenarios": [
-            "Brighter Together Our Grand Concert"
+            "Grand Concert"
         ],
         "characters": [],
         "matchers": []
@@ -2852,12 +3012,12 @@
     "Queen of Dance": {
         "name": "Queen of Dance",
         "bullet_points": [
-            "Brighter Together Our Grand Concert scenario only",
+            "Grand Concert scenario only",
             "Gather a total of 300 or more Dance tokens",
             "Complete the Career"
         ],
         "scenarios": [
-            "Brighter Together Our Grand Concert"
+            "Grand Concert"
         ],
         "characters": [],
         "matchers": []
@@ -3700,6 +3860,39 @@
         ],
         "matchers": []
     },
+    "Surpassing the Master": {
+        "name": "Surpassing the Master",
+        "bullet_points": [
+            "Grandmasters scenario only",
+            "Win the GUR, WBC, SWBC and Grand Masters race"
+        ],
+        "scenarios": [
+            "Grandmasters"
+        ],
+        "characters": [],
+        "matchers": [
+            {
+                "type": "winRace",
+                "name": "GUR",
+                "displayLabel": "Win the GUR"
+            },
+            {
+                "type": "winRace",
+                "name": "WBC",
+                "displayLabel": "Win the WBC"
+            },
+            {
+                "type": "winRace",
+                "name": "SWBC",
+                "displayLabel": "Win the SWBC"
+            },
+            {
+                "type": "winRace",
+                "name": "Grand Masters race",
+                "displayLabel": "Win the Grand Masters race"
+            }
+        ]
+    },
     "Talent Takes Time": {
         "name": "Talent Takes Time",
         "bullet_points": [
@@ -3807,14 +4000,26 @@
             }
         ]
     },
+    "The Inheritor": {
+        "name": "The Inheritor",
+        "bullet_points": [
+            "Grandmasters scenario only",
+            "Obtain one of each Goddess' Wisdom"
+        ],
+        "scenarios": [
+            "Grandmasters"
+        ],
+        "characters": [],
+        "matchers": []
+    },
     "The Key to Success": {
         "name": "The Key to Success",
         "bullet_points": [
-            "Brighter Together Our Grand Concert scenario only",
+            "Grand Concert scenario only",
             "Lead the Grand Live to great success"
         ],
         "scenarios": [
-            "Brighter Together Our Grand Concert"
+            "Grand Concert"
         ],
         "characters": [],
         "matchers": []
@@ -3979,6 +4184,20 @@
         "scenarios": [],
         "characters": [
             "Nakayama Festa"
+        ],
+        "matchers": []
+    },
+    "Turf Artiste": {
+        "name": "Turf Artiste",
+        "bullet_points": [
+            "Mr. C.B. only",
+            "Win the Satsuki Sho and Tokyo Yushun (Japanese Derby) as a End Closer",
+            "Win the Kikuka Sho as a End Closer with a lead of at least 3 horse lengths",
+            "Earn a total of at least 320000 fans"
+        ],
+        "scenarios": [],
+        "characters": [
+            "Mr. C.B."
         ],
         "matchers": []
     },
@@ -4368,12 +4587,12 @@
     "Virtuoso Vocalist": {
         "name": "Virtuoso Vocalist",
         "bullet_points": [
-            "Brighter Together Our Grand Concert scenario only",
+            "Grand Concert scenario only",
             "Practice 10 or more different songs",
             "Complete the Career"
         ],
         "scenarios": [
-            "Brighter Together Our Grand Concert"
+            "Grand Concert"
         ],
         "characters": [],
         "matchers": []
@@ -4414,12 +4633,12 @@
     "Visual Kei": {
         "name": "Visual Kei",
         "bullet_points": [
-            "Brighter Together Our Grand Concert scenario only",
+            "Grand Concert scenario only",
             "Gather a total of 300 or more Visual tokens",
             "Complete the Career"
         ],
         "scenarios": [
-            "Brighter Together Our Grand Concert"
+            "Grand Concert"
         ],
         "characters": [],
         "matchers": []
