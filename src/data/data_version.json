@@ -1,15 +1,15 @@
 {
-    "version": "2026-11-15T18:40:33Z",
-    "label": "2026-11-15",
+    "version": "2026-12-20T16:30:38Z",
+    "label": "Daiichi Ruby 2026-12-14",
     "minAppVersion": "5.8.8",
     "files": {
-        "characters.json": "c883c5dc79c94a64fc5058ab8767070b",
-        "supports.json": "b739079cff3a53887b176a1b0c17a523",
-        "skills.json": "bd359744d013b9474bc7f9ba4acf8e79",
-        "epithets.json": "bb3a4ae25c0308e9452f49994ad0e3b0",
-        "characterPresets.json": "4443f003153a9b04ea4caa2b88228681",
-        "character_objectives.json": "cc86cb5008c7c3d9ecb6dba44aa03e36",
-        "traineeCards.json": "4852c54034c561ee8523edfcbd464893",
-        "supportCards.json": "db15e57575091c878c3ffd9b98712470"
+        "characters.json": "5e0fc7d7275bd535204e30d196bd27c5",
+        "supports.json": "61f004f1ca3cab7264ddc6f91f267298",
+        "skills.json": "d1834edd5d6f3787e9e7abd3d040325b",
+        "epithets.json": "115dfa2a4b68510575697beeffe5d039",
+        "characterPresets.json": "12dcd2a33ad7d2d660ea48353eca7e3b",
+        "character_objectives.json": "9aaa2c07d8e10825e5ef27c3e220bd6a",
+        "traineeCards.json": "fd4f4f5926b4ae7d4672fe64a5254378",
+        "supportCards.json": "455186b1f8f540bb288b477819cc0bb4"
     }
 }
