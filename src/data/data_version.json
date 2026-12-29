@@ -1,15 +1,15 @@
 {
-    "version": "2026-11-15T18:40:33Z",
-    "label": "2026-11-15",
+    "version": "2026-12-29T19:22:11Z",
+    "label": "Mejiro Ardan (Ballroom) 2026-12-27",
     "minAppVersion": "5.8.8",
     "files": {
-        "characters.json": "c883c5dc79c94a64fc5058ab8767070b",
-        "supports.json": "b739079cff3a53887b176a1b0c17a523",
-        "skills.json": "bd359744d013b9474bc7f9ba4acf8e79",
-        "epithets.json": "bb3a4ae25c0308e9452f49994ad0e3b0",
-        "characterPresets.json": "4443f003153a9b04ea4caa2b88228681",
-        "character_objectives.json": "cc86cb5008c7c3d9ecb6dba44aa03e36",
-        "traineeCards.json": "4852c54034c561ee8523edfcbd464893",
-        "supportCards.json": "db15e57575091c878c3ffd9b98712470"
+        "characters.json": "80468768a67b96a2f257f7a6e2819f9a",
+        "supports.json": "b9da194e6bc96e309151974d42ff5de6",
+        "skills.json": "0ba1f5526262a3d2e29a35cbd33d8d3d",
+        "epithets.json": "b03f94ba9ac8d709d82945cd161451ee",
+        "characterPresets.json": "50cfc99de48dbdcda74a2886913304fb",
+        "character_objectives.json": "b072482afb6efb18a4f058bd0ce3c45a",
+        "traineeCards.json": "64fcaf70f7ed3026dc25f19d605eeee6",
+        "supportCards.json": "f9043e51948b6b21a2208d6fb4c0ea34"
     }
 }

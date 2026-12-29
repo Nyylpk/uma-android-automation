@@ -1018,6 +1018,115 @@
             }
         ]
     },
+    "Daiichi Ruby": {
+        "name": "Daiichi Ruby",
+        "mandatoryRaces": [
+            {
+                "turn": 29,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Fillies' Revue",
+                        "grade": "G2",
+                        "surface": "Turf",
+                        "distanceType": "Sprint",
+                        "fans": 5200
+                    }
+                ]
+            },
+            {
+                "turn": 31,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Oka Sho",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Mile",
+                        "fans": 10500
+                    }
+                ]
+            },
+            {
+                "turn": 34,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Japanese Oaks",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 11000
+                    }
+                ]
+            },
+            {
+                "turn": 41,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Rose Stakes",
+                        "grade": "G2",
+                        "surface": "Turf",
+                        "distanceType": "Mile",
+                        "fans": 5200
+                    }
+                ]
+            },
+            {
+                "turn": 54,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Takamatsunomiya Kinen",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Sprint",
+                        "fans": 13000
+                    }
+                ]
+            },
+            {
+                "turn": 59,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Yasuda Kinen",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Mile",
+                        "fans": 13000
+                    }
+                ]
+            },
+            {
+                "turn": 66,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Sprinters Stakes",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Sprint",
+                        "fans": 13000
+                    }
+                ]
+            },
+            {
+                "turn": 70,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Mile Championship",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Mile",
+                        "fans": 11000
+                    }
+                ]
+            }
+        ]
+    },
     "Daitaku Helios": {
         "name": "Daitaku Helios",
         "mandatoryRaces": [
@@ -4386,6 +4495,115 @@
             }
         ]
     },
+    "Mr. C.B.": {
+        "name": "Mr. C.B.",
+        "mandatoryRaces": [
+            {
+                "turn": 27,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Kyodo News Hai",
+                        "grade": "G3",
+                        "surface": "Turf",
+                        "distanceType": "Mile",
+                        "fans": 3800
+                    }
+                ]
+            },
+            {
+                "turn": 31,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Satsuki Sho",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 11000
+                    }
+                ]
+            },
+            {
+                "turn": 34,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Tokyo Yushun (Japanese Derby)",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 20000
+                    }
+                ]
+            },
+            {
+                "turn": 44,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Kikuka Sho",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Long",
+                        "fans": 12000
+                    }
+                ]
+            },
+            {
+                "turn": 60,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Takarazuka Kinen",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 15000
+                    }
+                ]
+            },
+            {
+                "turn": 68,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Tenno Sho (Autumn)",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 15000
+                    }
+                ]
+            },
+            {
+                "turn": 70,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Japan Cup",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 30000
+                    }
+                ]
+            },
+            {
+                "turn": 72,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Arima Kinen",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Long",
+                        "fans": 30000
+                    }
+                ]
+            }
+        ]
+    },
     "Nakayama Festa": {
         "name": "Nakayama Festa",
         "mandatoryRaces": [
@@ -5720,6 +5938,89 @@
             }
         ]
     },
+    "Shinko Windy": {
+        "name": "Shinko Windy",
+        "mandatoryRaces": [
+            {
+                "turn": 36,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Unicorn Stakes",
+                        "grade": "G3",
+                        "surface": "Dirt",
+                        "distanceType": "Mile",
+                        "fans": 3500
+                    }
+                ]
+            },
+            {
+                "turn": 37,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Japan Dirt Derby",
+                        "grade": "G1",
+                        "surface": "Dirt",
+                        "distanceType": "Medium",
+                        "fans": 4500
+                    }
+                ]
+            },
+            {
+                "turn": 50,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Tokai Stakes",
+                        "grade": "G2",
+                        "surface": "Dirt",
+                        "distanceType": "Mile",
+                        "fans": 5500
+                    }
+                ]
+            },
+            {
+                "turn": 52,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "February Stakes",
+                        "grade": "G1",
+                        "surface": "Dirt",
+                        "distanceType": "Mile",
+                        "fans": 10000
+                    }
+                ]
+            },
+            {
+                "turn": 60,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Teio Sho",
+                        "grade": "G1",
+                        "surface": "Dirt",
+                        "distanceType": "Medium",
+                        "fans": 6000
+                    }
+                ]
+            },
+            {
+                "turn": 71,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Champions Cup",
+                        "grade": "G1",
+                        "surface": "Dirt",
+                        "distanceType": "Mile",
+                        "fans": 10000
+                    }
+                ]
+            }
+        ]
+    },
     "Silence Suzuka": {
         "name": "Silence Suzuka",
         "mandatoryRaces": [
@@ -6221,6 +6522,115 @@
                         "surface": "Turf",
                         "distanceType": "Medium",
                         "fans": 10500
+                    }
+                ]
+            }
+        ]
+    },
+    "Symboli Kris S": {
+        "name": "Symboli Kris S",
+        "mandatoryRaces": [
+            {
+                "turn": 32,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Aoba Sho",
+                        "grade": "G2",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 5400
+                    }
+                ]
+            },
+            {
+                "turn": 34,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Tokyo Yushun (Japanese Derby)",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 20000
+                    }
+                ]
+            },
+            {
+                "turn": 44,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Tenno Sho (Autumn)",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 15000
+                    }
+                ]
+            },
+            {
+                "turn": 48,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Arima Kinen",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Long",
+                        "fans": 30000
+                    }
+                ]
+            },
+            {
+                "turn": 60,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Takarazuka Kinen",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 15000
+                    }
+                ]
+            },
+            {
+                "turn": 68,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Tenno Sho (Autumn)",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 15000
+                    }
+                ]
+            },
+            {
+                "turn": 70,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Japan Cup",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 30000
+                    }
+                ]
+            },
+            {
+                "turn": 72,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Arima Kinen",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Long",
+                        "fans": 30000
                     }
                 ]
             }
@@ -6797,6 +7207,76 @@
                         "surface": "Turf",
                         "distanceType": "Medium",
                         "fans": 15000
+                    }
+                ]
+            }
+        ]
+    },
+    "Twin Turbo": {
+        "name": "Twin Turbo",
+        "mandatoryRaces": [
+            {
+                "turn": 37,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Radio Nikkei Sho",
+                        "grade": "G3",
+                        "surface": "Turf",
+                        "distanceType": "Mile",
+                        "fans": 3800
+                    }
+                ]
+            },
+            {
+                "turn": 42,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "St. Lite Kinen",
+                        "grade": "G2",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 5400
+                    }
+                ]
+            },
+            {
+                "turn": 61,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Tanabata Sho",
+                        "grade": "G3",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 4100
+                    }
+                ]
+            },
+            {
+                "turn": 66,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "All Comers",
+                        "grade": "G2",
+                        "surface": "Turf",
+                        "distanceType": "Medium",
+                        "fans": 6700
+                    }
+                ]
+            },
+            {
+                "turn": 72,
+                "isChoice": false,
+                "options": [
+                    {
+                        "raceName": "Arima Kinen",
+                        "grade": "G1",
+                        "surface": "Turf",
+                        "distanceType": "Long",
+                        "fans": 30000
                     }
                 ]
             }

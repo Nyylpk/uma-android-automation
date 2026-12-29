@@ -1724,6 +1724,29 @@
             "wit": 20
         }
     },
+    "104301": {
+        "name": "Shinko Windy",
+        "title": "[Wicked Punk]",
+        "aptitudes": {
+            "turf": "F",
+            "dirt": "A",
+            "sprint": "C",
+            "mile": "A",
+            "medium": "B",
+            "long": "G",
+            "front": "G",
+            "pace": "A",
+            "late": "B",
+            "end": "F"
+        },
+        "growth": {
+            "speed": 10,
+            "stamina": 0,
+            "power": 10,
+            "guts": 10,
+            "wit": 0
+        }
+    },
     "104401": {
         "name": "Sweep Tosho",
         "title": "[Platanus Witch]",
@@ -2092,6 +2115,29 @@
             "wit": 10
         }
     },
+    "105701": {
+        "name": "Mr. C.B.",
+        "title": "[Clear Bliss]",
+        "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "B",
+            "medium": "A",
+            "long": "A",
+            "front": "G",
+            "pace": "E",
+            "late": "A",
+            "end": "A"
+        },
+        "growth": {
+            "speed": 10,
+            "stamina": 10,
+            "power": 0,
+            "guts": 0,
+            "wit": 10
+        }
+    },
     "105801": {
         "name": "Meisho Doto",
         "title": "[Turbulent Blue]",
@@ -2345,6 +2391,29 @@
             "wit": 0
         }
     },
+    "106601": {
+        "name": "Twin Turbo",
+        "title": "[Turbo Engine! Full Throttle!]",
+        "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "G",
+            "mile": "A",
+            "medium": "A",
+            "long": "E",
+            "front": "A",
+            "pace": "G",
+            "late": "G",
+            "end": "G"
+        },
+        "growth": {
+            "speed": 30,
+            "stamina": 0,
+            "power": 0,
+            "guts": 0,
+            "wit": 0
+        }
+    },
     "106701": {
         "name": "Satono Diamond",
         "title": "[Natural Brilliance]",
@@ -2460,6 +2529,29 @@
             "wit": 10
         }
     },
+    "106902": {
+        "name": "Sakura Chiyono O",
+        "title": "[Fleur Enneigée]",
+        "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "E",
+            "mile": "A",
+            "medium": "A",
+            "long": "E",
+            "front": "B",
+            "pace": "A",
+            "late": "F",
+            "end": "G"
+        },
+        "growth": {
+            "speed": 8,
+            "stamina": 0,
+            "power": 14,
+            "guts": 0,
+            "wit": 8
+        }
+    },
     "107101": {
         "name": "Mejiro Ardan",
         "title": "[Crystalline]",
@@ -2481,6 +2573,29 @@
             "power": 0,
             "guts": 0,
             "wit": 20
+        }
+    },
+    "107102": {
+        "name": "Mejiro Ardan",
+        "title": "[Neige Émeraude]",
+        "aptitudes": {
+            "turf": "A",
+            "dirt": "F",
+            "sprint": "E",
+            "mile": "B",
+            "medium": "A",
+            "long": "D",
+            "front": "C",
+            "pace": "A",
+            "late": "D",
+            "end": "G"
+        },
+        "growth": {
+            "speed": 8,
+            "stamina": 8,
+            "power": 0,
+            "guts": 0,
+            "wit": 14
         }
     },
     "107201": {
@@ -2549,6 +2664,52 @@
             "stamina": 0,
             "power": 0,
             "guts": 10,
+            "wit": 10
+        }
+    },
+    "108301": {
+        "name": "Symboli Kris S",
+        "title": "[Onyx Soldier]",
+        "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "G",
+            "mile": "E",
+            "medium": "A",
+            "long": "A",
+            "front": "G",
+            "pace": "A",
+            "late": "A",
+            "end": "D"
+        },
+        "growth": {
+            "speed": 0,
+            "stamina": 15,
+            "power": 15,
+            "guts": 0,
+            "wit": 0
+        }
+    },
+    "108501": {
+        "name": "Daiichi Ruby",
+        "title": "[Opulent Gem]",
+        "aptitudes": {
+            "turf": "A",
+            "dirt": "G",
+            "sprint": "A",
+            "mile": "A",
+            "medium": "C",
+            "long": "G",
+            "front": "E",
+            "pace": "B",
+            "late": "A",
+            "end": "A"
+        },
+        "growth": {
+            "speed": 0,
+            "stamina": 0,
+            "power": 20,
+            "guts": 0,
             "wit": 10
         }
     },
